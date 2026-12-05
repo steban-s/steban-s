@@ -116,13 +116,6 @@ Aquí iré compartiendo mis proyectos y experimentos mientras avanzo.
 
 ---
 
-##  Mi actividad en GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=steban-s&show_icons=true&theme=tokyonight&hide_border=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=steban-s&layout=compact&theme=tokyonight&hide_border=true" height="165">
-</p>
-
 ---
 
 ## Mi objetivo
