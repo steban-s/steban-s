@@ -110,7 +110,6 @@ Mi objetivo es aprender a crear mi propio entorno de escritorio personalizado pa
 Aquí iré compartiendo mis proyectos y experimentos mientras avanzo.
 
 - 🔹 **Proyectos de Python:** próximamente.
-- 🔹 **APIs con FastAPI:** próximamente.
 - 🔹 **Proyectos web:** próximamente.
 - 🔹 **Mi escritorio con Quickshell:** próximamente.
 
