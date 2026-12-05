@@ -70,7 +70,7 @@ No soy un desarrollador profesional todavía; estoy aprendiendo, experimentando 
 - [ ] Conectar frontend, backend y bases de datos.
 - [ ] Construir y desplegar aplicaciones completas.
 
-### 🐧 Linux y Quickshell
+###  Linux y Quickshell
 
 Mi objetivo es aprender a crear mi propio entorno de escritorio personalizado para Linux.
 
@@ -96,7 +96,7 @@ Mi objetivo es aprender a crear mi propio entorno de escritorio personalizado pa
 
 ---
 
-##  Algunas de mis inspiraciones
+##  
 
 <p align="center">
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLz4JiDH8yAFVhp9AbgWgAtwby4pQwN5Lm9a2u2jyGGBtUmihM9FCU9Y1&s=10" width="42%" alt="Sasuke Uchiha">
