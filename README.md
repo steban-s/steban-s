@@ -1,6 +1,6 @@
 <!-- BANNER DE MIKU -->
 <p align="center">
-  <img src="[assets/miku-banner.png](https://i.pinimg.com/originals/3d/0b/c3/3d0bc327b2fa3853f5d73d2889f4c7ad.gif)" width="100%" alt="Miku banner">
+  <img src="https://i.pinimg.com/originals/3d/0b/c3/3d0bc327b2fa3853f5d73d2889f4c7ad.gif" width="100%" alt="Miku banner">
 </p>
 
 <h1 align="center"> ¡Hola! Soy Steban</h1>
